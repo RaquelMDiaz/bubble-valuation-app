@@ -1,5 +1,8 @@
 # bubble-valuation-app
 The valuation app is a Bubble app. This repository merely contains the corresponding documentation.
+Website link: https://raquelmarianadiaz-57212.bubbleapps.io/version-test
+Backend link: https://bubble.io/page?id=raquelmarianadiaz-57212&version=test&open_chat=true&tab=Design&name=index&ai_generated=true&type=page&wf_item=df0150f7-3865-40e0-b50f-0a50121e7ff3
+Access may be granted upon request. To request access, contact Raquel Diaz at raquel.mariana.diaz@gmail.com.
 
 Tool selection
 The application has been built with Bubble.io. Using this tool allows the team to develop an app with an acceptable level of personalization in terms of stylings and backend functionality. Using this tool’s Copilot significantly speeds up the process.
